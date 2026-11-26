@@ -27,7 +27,7 @@ También cuento con conocimientos de desarrollo Backend utilizando Node.js, inte
   **Tecnologías:** Astro, Javascript, CSS
 
 - [Objetivos](https://github.com/FrancoRigante01/Objetivos)  
-  Aplicación web para organizar objetivos, subtareas, listas y recordatorios.
+  Aplicación web para organizar objetivos, subtareas, listas y recordatorios.         
   **Tecnologías:** Angular, TypeScript, Tailwind CSS, Vitest, GitHub Actions 
   
 ## 📫 Contacto
