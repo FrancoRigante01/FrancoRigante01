@@ -26,6 +26,10 @@ También cuento con conocimientos de desarrollo Backend utilizando Node.js, inte
   Aplicación web interactiva para interpretar sueños.         
   **Tecnologías:** Astro, Javascript, CSS
 
+- [Objetivos](https://github.com/FrancoRigante01/Objetivos)  
+  Aplicación web para organizar objetivos, subtareas, listas y recordatorios.
+  **Tecnologías:** Angular, TypeScript, Tailwind CSS, Vitest, GitHub Actions 
+  
 ## 📫 Contacto
 - Email: francorigante01@gmail.com
 - LinkedIn: https://www.linkedin.com/in/franco-rigante/
